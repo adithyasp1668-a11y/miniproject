@@ -1,0 +1,8 @@
+DATASET SPLIT SUMMARY
+=====================
+Total records: 12000
+Training records: 9600
+Testing records: 2400
+Training runs: 48
+Testing runs: 12
+Overlapping runs: 0

@@ -1,0 +1,13 @@
+{
+    "fault_classification": {
+        "accuracy": 0.9420833333333334
+    },
+    "health_classification": {
+        "accuracy": 0.97125
+    },
+    "rul_regression": {
+        "MAE": 28.091194722658063,
+        "RMSE": 61.98814489207134,
+        "R2": 0.9969006511346933
+    }
+}

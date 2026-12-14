@@ -1,0 +1,6 @@
+uptime_ms,throttle_us,rpm,pulses_1s,vibration_active,vibration_events_1s,vibration_events_total,motor_temp_C,ambient_temp_C,humidity_pct,audio_rms,audio_peak,mic_ready,operating_condition
+206739,1100,0.00,0,0,0,63,26.50,24.60,58.20,45.81,185,1,NOMINAL_RUN
+207741,1100,0.00,0,0,0,63,26.50,24.60,58.20,35.88,70,1,NOMINAL_RUN
+208741,1100,0.00,0,0,0,63,26.50,24.60,58.20,21.85,48,1,NOMINAL_RUN
+209747,1100,0.00,0,0,1,64,26.50,24.60,58.20,87.23,152,1,NOMINAL_RUN
+210749,1100,0.00,0,0,0,64,26.50,24.60,58.20,40.86,76,1,NOMINAL_RUN
